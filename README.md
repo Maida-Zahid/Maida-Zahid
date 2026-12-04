@@ -1,4 +1,4 @@
-<img src="Y[OUR_BANNER_IMAGE_URL](https://www.magnific.com/free-photos-vectors/anime-pet-discord-banner)" alt="Banner" width="100%" >
+<img src="https://www.magnific.com/free-photos-vectors/anime-pet-discord-banner" alt="Banner" width="100%" >
 <h1 align="center">Assalam-o-alaikum! , I'm Maida Zahid</h1>
 <h3 align="center">Software Engineering student</h3>
 <img align="right" alt="Coding" width="350" src="https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3" />
