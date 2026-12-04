@@ -1,9 +1,9 @@
-[![MasterHead](https://www.magnific.com/free-photos-vectors/anime-girl-banner/3)
+<img src="Y[OUR_BANNER_IMAGE_URL](https://www.magnific.com/free-photos-vectors/anime-pet-discord-banner)" alt="Banner" width="100%" />
 <h1 align="center">Assalam-o-alaikum! , I'm Maida Zahid</h1>
 <h3 align="center">Software Engineering student</h3>
-<img align="right" alt="Coding" width="400" src="[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3UxShhd-xUDcjK6Uwk9Q6DWeuAncgkkodm6O9sk7arLlvkAyRcfhTxiJm&s=10](https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3)">
-<p align="left"> <img src="https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3" alt="Kiran-Sarwar" /> </p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=" alt="Kiran-Sarwar" /></a> </p>
+<img align="right" alt="Coding" width="350" src="https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3" />
+<p align="left"> <img src="https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3" alt="Maida-Zahid" /> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=" alt="Maida-Zahid" /></a> </p>
 
 -  I’m currently learning **Python and Prompt Engineering**
 -  I’m looking to collaborate on **AI/LLM-based mini projects (RAG, sentiment analysis, classifiers)**
