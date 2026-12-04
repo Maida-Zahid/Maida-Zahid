@@ -5,17 +5,16 @@
 <p align="left"> <img src="https://medium.com/bunhere/making-a-simple-github-profile-13bd26a7f4d3" alt="Maida-Zahid" /> </p>
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=" alt="Maida-Zahid" /></a> </p>
 
--  I’m currently learning **Python and Prompt Engineering**
--  I’m looking to collaborate on **AI/LLM-based mini projects (RAG, sentiment analysis, classifiers)**
+-  I’m currently learning **Web Development**
+-  I’m looking to collaborate on **Quality Assurance and AI Related Fields**
 -  I’m looking for help with **Deepening my ML/DL foundations and real-world LLM app architecture**
--  Ask me about **Python, C++, Prompt Engineering, MySQL/DBMS, LLM APIs**
--  How to reach me **kiransarwar05@gmail.com**
--  Fun fact **I paint under @tilismicanvas when I'm not debugging code**
+-  Ask me about **C++, Prompt Engineering, MongoDB/MySQL/DBMS**
+-  How to reach me **maidazahid309@gmail.com**
+-  Fun fact **I love video editing**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/kiran-sarwar-515a7b379" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kiran Sarwar" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/KiranSarwar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="KiranSarwar" height="30" width="40" /></a>
+<a href="www.linkedin.com/in/maida-zahid-aba91a37a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kiran Sarwar" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
